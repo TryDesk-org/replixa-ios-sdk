@@ -17,7 +17,7 @@ try Replixa.configure(
 
 ```swift
 public init(
-    apiUrl: URL = ReplixaOptions.stagingApiUrl,
+    apiUrl: URL = ReplixaOptions.defaultApiUrl,
     colorScheme: ReplixaColorScheme = .workspace,
     locale: String? = nil,
     logLevel: ReplixaLogLevel = .warning,
@@ -78,10 +78,10 @@ shown only on the device; it is never sent as a message. See [Welcome message](.
 
 ## Type properties
 
-### stagingApiUrl
+### defaultApiUrl
 
 ```swift
-public static let stagingApiUrl: URL
+public static let defaultApiUrl: URL
 ```
 
 The default API URL, `https://api.replixa.io/v1`; the default value of `apiUrl`.

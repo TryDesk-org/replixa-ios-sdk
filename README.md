@@ -8,15 +8,6 @@ The SDK ships as one closed binary, `Replixa.xcframework`, attached to each
 [GitHub release](https://github.com/TryDesk-org/replixa-ios-sdk/releases) of this repository. This repository holds
 the package manifest, the podspec, the documentation and a sample app. It does not contain the SDK source code.
 
-<p>
-  <img src="docs/screenshots/welcome-dark.png" width="200" alt="Welcome screen, dark">
-  <img src="docs/screenshots/conversation-light.png" width="200" alt="Conversation, light">
-  <img src="docs/screenshots/attachments-dark.png" width="200" alt="Attachments uploading in the composer, dark">
-  <img src="docs/screenshots/prechat-light.png" width="200" alt="Pre-chat form, light">
-</p>
-
-More screens in light and dark: [Screenshots](#screenshots).
-
 ## Requirements
 
 - iOS 16.0 or later
@@ -53,18 +44,20 @@ Swift Package Manager downloads the release zip and checks it against the checks
 
 ### CocoaPods
 
-Replixa is not published to the CocoaPods trunk. Point your `Podfile` at the podspec of the release tag:
+The CocoaPods trunk has been read-only since December 2026, so Replixa is not published there. Point your `Podfile`
+at the podspec of the release tag instead (replace `<version>` with the version you want, for example `1.0.0`):
 
 ```ruby
 platform :ios, '16.0'
 use_frameworks!
 
 target 'YourApp' do
-  pod 'Replixa', :podspec => 'https://raw.githubusercontent.com/TryDesk-org/replixa-ios-sdk/1.0.0/Replixa.podspec'
+  pod 'Replixa', :podspec => 'https://raw.githubusercontent.com/TryDesk-org/replixa-ios-sdk/<version>/Replixa.podspec'
 end
 ```
 
-Then run `pod install`. The podspec downloads the same release zip and checks its SHA-256.
+Then run `pod install`. The podspec downloads the same release zip as Swift Package Manager and checks its SHA-256.
+Swift Package Manager stays the recommended way: it resolves version ranges and updates for you.
 
 ## Quick start
 
@@ -197,15 +190,7 @@ let subscription = Replixa.addListener { event in
 
 ## Screenshots
 
-| | Dark | Light |
-| --- | --- | --- |
-| Welcome | <img src="docs/screenshots/welcome-dark.png" width="220" alt="Welcome, dark"> | <img src="docs/screenshots/welcome-light.png" width="220" alt="Welcome, light"> |
-| Conversation | <img src="docs/screenshots/conversation-dark.png" width="220" alt="Conversation, dark"> | <img src="docs/screenshots/conversation-light.png" width="220" alt="Conversation, light"> |
-| Attachments | <img src="docs/screenshots/attachments-dark.png" width="220" alt="Attachments, dark"> | <img src="docs/screenshots/attachments-light.png" width="220" alt="Attachments, light"> |
-| Pre-chat form | <img src="docs/screenshots/prechat-dark.png" width="220" alt="Pre-chat, dark"> | <img src="docs/screenshots/prechat-light.png" width="220" alt="Pre-chat, light"> |
-| Offline | <img src="docs/screenshots/offline-dark.png" width="220" alt="Offline, dark"> | <img src="docs/screenshots/offline-light.png" width="220" alt="Offline, light"> |
-
-Screenshots use sample data and the default accent colour; your chat uses your workspace's settings.
+Screenshots of the chat screens in light and dark mode will be added here before the 1.0.0 release.
 
 ## What is in 1.0
 

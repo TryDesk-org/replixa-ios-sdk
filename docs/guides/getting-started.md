@@ -15,20 +15,23 @@ In the Replixa dashboard:
 
 Requirements: iOS 16.0 or later, Xcode 26 or later.
 
-**Swift Package Manager.** In Xcode choose **File > Add Package Dependencies...**, enter
+**Swift Package Manager (recommended).** In Xcode choose **File > Add Package Dependencies...**, enter
 `https://github.com/TryDesk-org/replixa-ios-sdk`, pick **Up to Next Major Version** from `1.0.0` and add the
 **Replixa** product to your app target.
 
-**CocoaPods.**
+**CocoaPods.** The CocoaPods trunk has been read-only since December 2026, so use the podspec of the release tag
+(replace `<version>` with the version you want, for example `1.0.0`):
 
 ```ruby
 platform :ios, '16.0'
 use_frameworks!
 
 target 'YourApp' do
-  pod 'Replixa', :podspec => 'https://raw.githubusercontent.com/TryDesk-org/replixa-ios-sdk/1.0.0/Replixa.podspec'
+  pod 'Replixa', :podspec => 'https://raw.githubusercontent.com/TryDesk-org/replixa-ios-sdk/<version>/Replixa.podspec'
 end
 ```
+
+Swift Package Manager is the recommended way.
 
 The SDK needs no entries in your `Info.plist` and no extra capabilities. The photo and file pickers are the system
 pickers, which need no permission prompt.

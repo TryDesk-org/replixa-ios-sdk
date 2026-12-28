@@ -1,4 +1,5 @@
-# Replixa iOS SDK: CocoaPods spec for the closed binary. Not published to the CocoaPods trunk; use it with
+# Replixa iOS SDK: CocoaPods spec for the closed binary. The CocoaPods trunk is read-only since December 2026, so this
+# spec is not published there; use it with
 #   pod 'Replixa', :podspec => 'https://raw.githubusercontent.com/TryDesk-org/replixa-ios-sdk/<version>/Replixa.podspec'
 #
 # Release-managed: `s.version` and `:sha256` are set by the release for every version (sha256 of
