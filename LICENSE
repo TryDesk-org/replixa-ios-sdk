@@ -1,0 +1,166 @@
+# Replixa SDK License
+
+Version: [VERSION]. Last updated: [DATE].
+
+This licence covers the Replixa mobile software development kits:
+
+- the Replixa iOS SDK, distributed as `Replixa.xcframework` (Swift Package Manager and CocoaPods);
+- the Replixa Android SDK, distributed as the Android library `io.replixa:replixa-android` (Maven Central);
+
+together with their documentation, the API reference (javadoc / DocC) and any updates we provide (the "SDK").
+
+The SDK is provided by Replixa FZE, a Free Zone Establishment (FZE) registered in Ajman Free Zone, Ajman, United Arab Emirates ("Replixa", "we",
+"us"). "You" means the organisation or person that downloads, installs or uses the SDK. If you use the SDK on behalf
+of an organisation, you confirm you are authorised to accept this licence for it.
+
+By downloading, installing or using the SDK you agree to this licence. If you do not agree, do not use the SDK.
+
+## 1. Relationship to the Replixa Terms of Service
+
+The SDK is part of the Replixa service. Your use of the service is governed by the Replixa Terms of Service
+([TERMS OF SERVICE URL]) and, where applicable, the Data Processing Agreement. If this licence and the Terms of Service
+conflict about the SDK, this licence applies to the SDK; the Terms of Service apply to everything else.
+
+## 2. Licence grant
+
+Subject to this licence, we grant you a non-exclusive, non-transferable, non-sublicensable, revocable, worldwide
+licence, for as long as you hold an active Replixa account (workspace) in good standing, to:
+
+1. install and use the SDK to develop, test and build your own mobile applications ("Your Apps");
+2. embed the SDK, in the binary form we provide, in Your Apps, and distribute it only as an integrated part of Your
+   Apps to your end users (for example through the App Store or Google Play); and
+3. use the SDK only to connect Your Apps to the Replixa service under your own workspace.
+
+**Free plan.** The licence above also applies while you use a free Replixa plan, including distribution of Your Apps
+that contain the SDK, subject to that plan's limits.
+
+**Trials.** The licence above also applies during a trial of a paid Replixa plan. If a trial ends without a paid
+subscription, or a payment for a paid plan fails and is not resolved within the grace period in the Terms of Service,
+your workspace falls back to the free plan. The licence continues, and chat through the SDK in Your Apps keeps working
+within the free plan's limits. Subscribing to a paid plan restores the paid limits; you do not need to ship a new build
+of Your Apps for this.
+
+Your end users may use the SDK only as part of Your Apps. You are responsible for your end users' use of Your Apps and
+for giving them terms that are at least as protective of the SDK as this licence.
+
+## 3. Restrictions
+
+Except as expressly allowed in section 2, you must not, and must not allow anyone else to:
+
+1. copy, modify, adapt, translate or create derivative works of the SDK;
+2. reverse engineer, decompile, disassemble or otherwise try to derive the source code, structure or algorithms of the
+   SDK, or bypass its obfuscation;
+3. distribute, sell, rent, lease, lend, sublicense or otherwise make the SDK available on its own, as part of another
+   SDK, library, framework, template or development tool, or in any form other than embedded in Your Apps;
+4. use the SDK to connect to any service other than Replixa, or to build a product that competes with Replixa;
+5. remove, alter or hide any copyright, trademark, licence or other notices in the SDK or its documentation;
+6. use the SDK in breach of the law, of the Replixa acceptable-use rules ([ACCEPTABLE USE URL]) or of the rules of the
+   app store through which Your Apps are distributed.
+
+Points 1 and 2 do not apply to the extent that applicable law gives you a right that cannot be limited by contract
+(for example, a right to decompile for interoperability). Where the law requires it, you must first ask us for the
+information you need at support@replixa.io.
+
+The open-source components described in section 5 are not restricted by this section; their own licences apply.
+
+## 4. Ownership
+
+The SDK is licensed, not sold. We and our licensors keep all rights, title and interest in the SDK, including all
+intellectual property rights. All rights not expressly granted to you are reserved.
+
+"Replixa" and the Replixa logo are trademarks of Replixa, whether registered or unregistered, in any
+country where we use them. Until a registration is granted we mark them with the ™ symbol; after registration we may
+use ® where the registration applies. This licence gives you no right to use them except to identify truthfully that
+Your Apps use Replixa, and you must not register or use any name, logo or domain that is confusingly similar to them.
+
+If you send us feedback or suggestions about the SDK, we may use them without any obligation to you.
+
+You keep all rights in Your Apps. Data that Your Apps send through the SDK is handled under the Terms of Service, the
+Privacy Policy and the Data Processing Agreement.
+
+## 5. Third-party and open-source components
+
+The SDK uses open-source components under their own licences (mostly the Apache License 2.0). The list, with versions
+and licence links, is in the Replixa SDK third-party notices ([NOTICES URL], source
+`sdk-third-party-notices.md`) and in the `NOTICES` file of each distribution repository. Those licences govern
+those components, and nothing in this licence limits your rights under them.
+
+Sample code is licensed separately under the MIT License, as stated in each repository. "Sample code" means only the
+example apps in the public distribution repositories and the code snippets in the SDK documentation, which you may
+copy and adapt into Your Apps. The MIT License does not apply to the SDK itself (the `Replixa.xcframework` and the
+`io.replixa:replixa-android` library), which stays under this licence.
+
+## 6. Data collected by the SDK
+
+The SDK sends to the Replixa service only the data needed to provide chat (messages, attachments, visitor identifiers,
+device and app information you configure). The iOS SDK includes an Apple privacy manifest. You are responsible for
+disclosing this processing in Your Apps' privacy notices and app store privacy labels.
+
+## 7. Updates and support
+
+We may release updates, fixes and new versions of the SDK. We support each version for at least 12 months after the
+release of the version that replaces it, and we give notice before support for a version ends. Some updates may be needed for Your Apps to keep working with the service.
+Updates are covered by this licence unless they come with a different one. We are not obliged to provide support or
+updates except as stated in your plan or the Terms of Service.
+
+We may change this licence for future versions of the SDK. A changed licence applies to versions released after the
+change; the version of this licence that came with a release keeps applying to that release.
+
+## 8. Term and termination
+
+This licence starts when you first download or use the SDK and continues while you have an active Replixa account,
+unless terminated earlier.
+
+It ends automatically if your Replixa account is closed or terminated, or if you breach this licence and do not cure
+the breach within 30 days of our notice (immediately for breaches of section 3).
+
+When the licence ends, including when you cancel your Replixa account, you must stop using the SDK and stop
+distributing new builds of Your Apps that contain it. Copies of Your Apps already installed by your end users may keep
+running, and you do not have to withdraw them, but the SDK in those copies stops connecting to the Replixa service and
+chat will no longer work in them. Sections 3, 4, 9, 10, 11 and 12 survive termination.
+
+## 9. Warranty disclaimer
+
+To the maximum extent permitted by law, the SDK is provided "as is" and "as available", without warranties of any
+kind, express or implied, including warranties of merchantability, fitness for a particular purpose, title and
+non-infringement. We do not warrant that the SDK is error-free, secure or uninterrupted, or that it works with every
+device, operating system version or third-party software. Some jurisdictions do not allow these exclusions, so parts
+of this section may not apply to you.
+
+## 10. Limitation of liability
+
+To the maximum extent permitted by law:
+
+1. we are not liable for any indirect, incidental, special, consequential or punitive damages, or for loss of profits,
+   revenue, data, goodwill or business, arising from or related to the SDK, even if we were told they were possible;
+   and
+2. our total liability arising from or related to the SDK is limited to the amounts you paid us for the Replixa
+   service in the 12 months before the event giving rise to the claim, or USD 100 if you paid nothing in that period.
+
+Nothing in this licence limits liability that cannot be limited by law (for example for fraud, or for death or
+personal injury caused by negligence).
+
+## 11. Export and compliance
+
+You must comply with all export control and sanctions laws that apply to the SDK and Your Apps.
+
+## 12. Governing law and disputes
+
+This licence is governed by the federal laws of the United Arab Emirates as applied in the Emirate of Ajman, without
+regard to conflict-of-laws rules. The courts of Ajman, United Arab Emirates, have exclusive jurisdiction over any
+dispute arising from or related to this licence.
+
+## 13. General
+
+This licence, together with the Terms of Service, is the whole agreement about the SDK. If any part is found
+unenforceable, the rest stays in effect. A failure to enforce a right is not a waiver. You may not assign this licence
+without our written consent; we may assign it to a successor of our business. If a translation is
+published, the English version prevails.
+
+## 14. Contact
+
+Replixa FZE, Ajman Free Zone, Ajman, United Arab Emirates. Licensing and legal questions: support@replixa.io.
+
+---
+
+Copyright (c) [YEAR] Replixa FZE. All rights reserved.

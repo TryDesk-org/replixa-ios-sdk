@@ -1,0 +1,40 @@
+Replixa iOS SDK third-party notices
+===================================
+
+Replixa iOS SDK [VERSION] (Replixa.xcframework)
+
+The Replixa SDKs are closed-source. They use the open-source components below, which stay under their own licences.
+Nothing in the Replixa SDK License limits your rights under these licences. The full list for all Replixa SDKs is
+published at [NOTICES URL].
+
+
+1. Runtime code
+---------------
+
+Replixa.xcframework contains only Replixa code. It has no third-party package dependencies at runtime. It links only
+Apple system frameworks provided by iOS 16 and later (Foundation, Security, Network, SwiftUI, UIKit, WebKit,
+PhotosUI, UniformTypeIdentifiers); these are part of the operating system, are not redistributed and need no notice.
+The Swift runtime is part of iOS 16 and later and is not bundled.
+
+
+2. Bundled font: Inter
+----------------------
+
+The framework's resource bundle contains the Inter typeface (Inter-Regular.ttf, Inter-Medium.ttf,
+Inter-SemiBold.ttf, Inter-Bold.ttf, version 4.1), used for the chat screens' text.
+
+  Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+  Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+
+The full licence text ships next to the fonts in the resource bundle as LICENSE-Inter.txt.
+
+
+3. Sample app
+-------------
+
+The sample app in Example/ and the code snippets in the documentation are licensed under the MIT License
+(LICENSE-SAMPLES). The MIT License does not apply to the SDK itself (Replixa.xcframework). The sample app uses no
+third-party components beyond the Replixa SDK and Apple's frameworks.
+
+
+Test-only components used to build the SDK are not distributed and are not listed.
