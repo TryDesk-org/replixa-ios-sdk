@@ -20,7 +20,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Replixa",
-            url: "https://github.com/TryDesk-org/replixa-ios-sdk/releases/download/\(version)/Replixa-\(version).xcframework.zip",
+            url: "https://github.com/replixaio/replixa-ios-sdk/releases/download/\(version)/Replixa-\(version).xcframework.zip",
             checksum: checksum
         )
     ]

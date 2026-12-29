@@ -5,7 +5,7 @@ shared inbox. The Replixa iOS SDK adds the Replixa chat to your iOS app, connect
 same conversation, team and settings as your website widget.
 
 The SDK ships as one closed binary, `Replixa.xcframework`, attached to each
-[GitHub release](https://github.com/TryDesk-org/replixa-ios-sdk/releases) of this repository. This repository holds
+[GitHub release](https://github.com/replixaio/replixa-ios-sdk/releases) of this repository. This repository holds
 the package manifest, the podspec, the documentation and a sample app. It does not contain the SDK source code.
 
 ## Requirements
@@ -22,7 +22,7 @@ the package manifest, the podspec, the documentation and a sample app. It does n
 In Xcode: **File > Add Package Dependencies...**, enter
 
 ```text
-https://github.com/TryDesk-org/replixa-ios-sdk
+https://github.com/replixaio/replixa-ios-sdk
 ```
 
 choose **Up to Next Major Version** from `1.0.0` and add the product **Replixa** to your app target.
@@ -31,7 +31,7 @@ Or in your own `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/TryDesk-org/replixa-ios-sdk", from: "1.0.0")
+    .package(url: "https://github.com/replixaio/replixa-ios-sdk", from: "1.0.0")
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
@@ -52,7 +52,7 @@ platform :ios, '16.0'
 use_frameworks!
 
 target 'YourApp' do
-  pod 'Replixa', :podspec => 'https://raw.githubusercontent.com/TryDesk-org/replixa-ios-sdk/<version>/Replixa.podspec'
+  pod 'Replixa', :podspec => 'https://raw.githubusercontent.com/replixaio/replixa-ios-sdk/<version>/Replixa.podspec'
 end
 ```
 

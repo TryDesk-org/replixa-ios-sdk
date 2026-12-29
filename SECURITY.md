@@ -25,7 +25,7 @@ License, section 7). Security fixes are released as new patch or minor versions;
 - Swift Package Manager checks the downloaded `Replixa-<version>.xcframework.zip` against the `checksum` in
   `Package.swift` of the release tag and refuses a mismatch.
 - CocoaPods checks the same zip against the `sha256` in `Replixa.podspec`.
-- Download the SDK only from the releases of `https://github.com/TryDesk-org/replixa-ios-sdk`.
+- Download the SDK only from the releases of `https://github.com/replixaio/replixa-ios-sdk`.
 
 ## What the SDK holds
 

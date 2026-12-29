@@ -20,4 +20,4 @@ Use a test workspace and test data while you try it.
 ## Use it outside this repository
 
 Copy the two Swift files into a new iOS app project and add the package
-`https://github.com/TryDesk-org/replixa-ios-sdk` (product **Replixa**) with **File > Add Package Dependencies...**.
+`https://github.com/replixaio/replixa-ios-sdk` (product **Replixa**) with **File > Add Package Dependencies...**.
