@@ -190,7 +190,9 @@ let subscription = Replixa.addListener { event in
 
 ## Screenshots
 
-Screenshots of the chat screens in light and dark mode will be added here before the 1.0.0 release.
+<p align="center"><img src="docs/demo.gif" width="300" alt="Replixa chat on iOS: welcome, typing, conversation and attachments"></p>
+
+The demo uses sample data and the default accent colour; your chat uses your workspace's settings.
 
 ## What is in 1.0
 
