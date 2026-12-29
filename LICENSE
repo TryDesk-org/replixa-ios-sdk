@@ -1,6 +1,6 @@
 # Replixa SDK License
 
-Version: [VERSION]. Last updated: [DATE].
+Version: 1.0.0. Last updated: 2026-12-29.
 
 This licence covers the Replixa mobile software development kits:
 
@@ -18,7 +18,7 @@ By downloading, installing or using the SDK you agree to this licence. If you do
 ## 1. Relationship to the Replixa Terms of Service
 
 The SDK is part of the Replixa service. Your use of the service is governed by the Replixa Terms of Service
-([TERMS OF SERVICE URL]) and, where applicable, the Data Processing Agreement. If this licence and the Terms of Service
+(https://replixa.io/legal/terms) and, where applicable, the Data Processing Agreement. If this licence and the Terms of Service
 conflict about the SDK, this licence applies to the SDK; the Terms of Service apply to everything else.
 
 ## 2. Licence grant
@@ -54,7 +54,7 @@ Except as expressly allowed in section 2, you must not, and must not allow anyon
    SDK, library, framework, template or development tool, or in any form other than embedded in Your Apps;
 4. use the SDK to connect to any service other than Replixa, or to build a product that competes with Replixa;
 5. remove, alter or hide any copyright, trademark, licence or other notices in the SDK or its documentation;
-6. use the SDK in breach of the law, of the Replixa acceptable-use rules ([ACCEPTABLE USE URL]) or of the rules of the
+6. use the SDK in breach of the law, of the Replixa acceptable-use rules (https://replixa.io/legal/acceptable-use) or of the rules of the
    app store through which Your Apps are distributed.
 
 Points 1 and 2 do not apply to the extent that applicable law gives you a right that cannot be limited by contract
@@ -81,7 +81,7 @@ Privacy Policy and the Data Processing Agreement.
 ## 5. Third-party and open-source components
 
 The SDK uses open-source components under their own licences (mostly the Apache License 2.0). The list, with versions
-and licence links, is in the Replixa SDK third-party notices ([NOTICES URL], source
+and licence links, is in the Replixa SDK third-party notices (https://replixa.io/legal/sdk-notices, source
 `sdk-third-party-notices.md`) and in the `NOTICES` file of each distribution repository. Those licences govern
 those components, and nothing in this licence limits your rights under them.
 
@@ -163,4 +163,4 @@ Replixa FZE, Ajman Free Zone, Ajman, United Arab Emirates. Licensing and legal q
 
 ---
 
-Copyright (c) [YEAR] Replixa FZE. All rights reserved.
+Copyright (c) 2026 Replixa FZE. All rights reserved.
