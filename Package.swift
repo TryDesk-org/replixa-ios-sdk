@@ -9,7 +9,7 @@
 import PackageDescription
 
 let version = "1.0.0"
-let checksum = "RELEASE_CHECKSUM_PLACEHOLDER"
+let checksum = "5de2b3b3060963b4e51f3b36981f556059dac9c0982ab3f1ef6605c0039fbce1"
 
 let package = Package(
     name: "Replixa",

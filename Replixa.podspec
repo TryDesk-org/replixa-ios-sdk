@@ -18,7 +18,7 @@ Pod::Spec.new do |s|
   s.swift_versions      = ['6.0']
   s.source              = {
     :http   => "https://github.com/replixaio/replixa-ios-sdk/releases/download/#{s.version}/Replixa-#{s.version}.xcframework.zip",
-    :sha256 => 'RELEASE_SHA256_PLACEHOLDER'
+    :sha256 => '5de2b3b3060963b4e51f3b36981f556059dac9c0982ab3f1ef6605c0039fbce1'
   }
   s.vendored_frameworks = 'Replixa.xcframework'
   s.frameworks          = 'Foundation', 'Security', 'Network', 'SwiftUI', 'UIKit', 'WebKit', 'PhotosUI',

@@ -1,11 +1,11 @@
 Replixa iOS SDK third-party notices
 ===================================
 
-Replixa iOS SDK [VERSION] (Replixa.xcframework)
+Replixa iOS SDK 1.0.0 (Replixa.xcframework)
 
 The Replixa SDKs are closed-source. They use the open-source components below, which stay under their own licences.
 Nothing in the Replixa SDK License limits your rights under these licences. The full list for all Replixa SDKs is
-published at [NOTICES URL].
+published at https://replixa.io/legal/sdk-notices.
 
 
 1. Runtime code
