@@ -3,6 +3,25 @@
 All notable changes to the Replixa iOS SDK. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-31
+
+### Fixed
+- The keyboard closes on a tap anywhere outside it and the composer (thread, header, empty area, pre-chat form). The
+  tap still reaches links, attachments, Retry and Close. Dragging the thread keeps dismissing it interactively.
+
+### Changed
+- First open with nothing cached: the header is a skeleton too (no "Connecting…" line), the composer keeps its normal
+  placeholder while dimmed, and the content fades in (not with Reduce Motion).
+- In a sheet (`.sheet { ReplixaChatView() }`, detected automatically) the header has a grab handle, more space and
+  close only; 24 pt top corners. Full screen is unchanged.
+- Opening the chat shows the last known state at once (also after a relaunch) and refreshes in the background. The
+  cache (widget config, conversation, newest 50 messages, at most 512 KB per website) is a protected file in
+  Application Support, excluded from backups. `reset()`, a refused session and another user delete it. Cached presence
+  is not shown as live.
+- `identify` with another user (different `userId`, or email when there is no id) now starts a new visitor and drops
+  the previous user's unsent messages, also without a `reset()` in between.
+
+
 ## [1.0.0] - 2026-12-29
 
 First public release.

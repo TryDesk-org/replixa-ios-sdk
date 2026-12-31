@@ -35,13 +35,13 @@ In Xcode: **File > Add Package Dependencies...**, enter
 https://github.com/replixaio/replixa-ios-sdk
 ```
 
-choose **Up to Next Major Version** from `1.0.0` and add the product **Replixa** to your app target.
+choose **Up to Next Major Version** from `1.0.1` and add the product **Replixa** to your app target.
 
 Or in your own `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/replixaio/replixa-ios-sdk", from: "1.0.0")
+    .package(url: "https://github.com/replixaio/replixa-ios-sdk", from: "1.0.1")
 ],
 targets: [
     .target(name: "YourApp", dependencies: [

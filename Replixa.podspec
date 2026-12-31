@@ -6,7 +6,7 @@
 # Replixa-<version>.xcframework.zip, the same zip Swift Package Manager uses). Do not edit them by hand.
 Pod::Spec.new do |s|
   s.name                = 'Replixa'
-  s.version             = '1.0.0'
+  s.version             = '1.0.1'
   s.summary             = 'Replixa in-app customer chat for iOS.'
   s.description         = 'In-app customer chat connected to your Replixa workspace. Closed binary framework ' \
                           '(Replixa.xcframework) under the Replixa SDK License.'
@@ -18,7 +18,7 @@ Pod::Spec.new do |s|
   s.swift_versions      = ['6.0']
   s.source              = {
     :http   => "https://github.com/replixaio/replixa-ios-sdk/releases/download/#{s.version}/Replixa-#{s.version}.xcframework.zip",
-    :sha256 => '5de2b3b3060963b4e51f3b36981f556059dac9c0982ab3f1ef6605c0039fbce1'
+    :sha256 => '685a340d132a996c4d46afb21923541fbaa6d3389cbfe39dd72e6cafa5d3bd5d'
   }
   s.vendored_frameworks = 'Replixa.xcframework'
   s.frameworks          = 'Foundation', 'Security', 'Network', 'SwiftUI', 'UIKit', 'WebKit', 'PhotosUI',

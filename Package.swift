@@ -8,8 +8,8 @@
 // `swift package compute-checksum Replixa-<version>.xcframework.zip`). Do not edit them by hand.
 import PackageDescription
 
-let version = "1.0.0"
-let checksum = "5de2b3b3060963b4e51f3b36981f556059dac9c0982ab3f1ef6605c0039fbce1"
+let version = "1.0.1"
+let checksum = "685a340d132a996c4d46afb21923541fbaa6d3389cbfe39dd72e6cafa5d3bd5d"
 
 let package = Package(
     name: "Replixa",
