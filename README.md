@@ -8,6 +8,12 @@ The SDK ships as one closed binary, `Replixa.xcframework`, attached to each
 [GitHub release](https://github.com/replixaio/replixa-ios-sdk/releases) of this repository. This repository holds
 the package manifest, the podspec, the documentation and a sample app. It does not contain the SDK source code.
 
+<p align="center">
+  <img src="docs/demo.webp" width="320" alt="Replixa chat on iOS: welcome, typing, conversation and attachments">
+</p>
+
+<p align="center"><sub>Sample data and the default accent colour; your chat uses your workspace's settings.</sub></p>
+
 ## Requirements
 
 - iOS 16.0 or later
@@ -187,12 +193,6 @@ let subscription = Replixa.addListener { event in
 }
 // Keep `subscription` alive for as long as you want events; call subscription.cancel() to stop.
 ```
-
-## Screenshots
-
-<p align="center"><img src="docs/demo.gif" width="300" alt="Replixa chat on iOS: welcome, typing, conversation and attachments"></p>
-
-The demo uses sample data and the default accent colour; your chat uses your workspace's settings.
 
 ## What is in 1.0
 
